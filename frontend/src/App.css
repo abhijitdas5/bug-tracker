@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Logout Button */
+button:first-of-type {
+  background: #ff4b5c;
+  color: white;
+}
+
+/* Form */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* Add Button */
+button:nth-of-type(2) {
+  background: #4caf50;
+  color: white;
+  width: 100%;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Status Colors */
+.todo {
+  border-left: 6px solid red;
+}
+
+.done {
+  border-left: 6px solid green;
+}
+
+/* Delete Button */
+.card button {
+  background: crimson;
+  color: white;
+  margin-top: 10px;
+}
